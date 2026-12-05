@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" role="img" aria-labelledby="t d">
+<title id="t">MotoGP Racing</title><desc id="d">Ilustración vectorial original de una motocicleta de competición en un circuito.</desc>
+<defs><linearGradient id="g" x1="0" x2="1"><stop stop-color="#1479d2"/><stop offset="1" stop-color="#092b61"/></linearGradient></defs>
+<rect width="900" height="500" fill="#121722"/><path d="M0 390 Q250 300 480 390 T900 350" fill="none" stroke="#394456" stroke-width="70"/>
+<path d="M0 390 Q250 300 480 390 T900 350" fill="none" stroke="#f4f6fb" stroke-width="4" stroke-dasharray="25 20"/>
+<circle cx="280" cy="340" r="75" fill="#090b10" stroke="#dce2ed" stroke-width="12"/><circle cx="670" cy="340" r="75" fill="#090b10" stroke="#dce2ed" stroke-width="12"/>
+<path d="M230 320 L340 220 L510 225 L630 310 L550 330 L440 295 L360 330 Z" fill="url(#g)" stroke="#f4f6fb" stroke-width="8"/>
+<path d="M340 220 L395 150 L535 165 L510 225 Z" fill="#1479d2"/><path d="M430 150 L530 150 L575 205 L505 205 Z" fill="#dbe4f0"/>
+<path d="M365 330 L430 280 L530 300 L590 330" fill="none" stroke="#f4f6fb" stroke-width="15"/>
+<path d="M300 250 L360 210 L410 220 L365 270 Z" fill="#f4f6fb" opacity=".9"/>
+<text x="40" y="75" fill="#fff" font-family="Arial" font-size="32" font-weight="bold">MOTOGP RACING</text>
+<text x="42" y="112" fill="#aeb8c8" font-family="Arial" font-size="18">MOTOGP · ILUSTRACIÓN VECTORIAL</text></svg>
